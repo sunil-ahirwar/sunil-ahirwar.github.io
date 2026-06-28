@@ -1,0 +1,16 @@
+Replace these placeholders with real images.
+
+Recommended sizes:
+- Hero: 1600x600 (use WebP or optimized JPEG)
+- Section/feature: 1200x600
+- Thumbnails: 800x450
+
+Suggested filenames:
+- hero.jpg or hero.webp
+- monitoring.jpg
+- kubernetes.jpg
+- kafka.jpg
+- bms.jpg
+- wms.jpg
+- cloud.jpg
+- security.jpg

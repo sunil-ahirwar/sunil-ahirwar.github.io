@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Sunil Ahirwar</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="simple-header">
+  <div class="container">
+    <h1>Contact</h1>
+  </div>
+</header>
+
+<main class="container contact-page">
+  <form id="contactForm">
+    <label>Name
+      <input type="text" name="name" required>
+    </label>
+    <label>Company
+      <input type="text" name="company">
+    </label>
+    <label>Email
+      <input type="email" name="email" required>
+    </label>
+    <label>Project type
+      <select name="project">
+        <option>Audit/POC</option>
+        <option>Migration</option>
+        <option>Advisory</option>
+      </select>
+    </label>
+    <label>Message
+      <textarea name="message" rows="6"></textarea>
+    </label>
+    <button type="submit" class="btn primary">Send</button>
+  </form>
+
+  <p class="note">Or email: <a href="mailto:contact@sunilahirwar.example">contact@sunilahirwar.example</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="container"><a href="index.html">Home</a></div>
+</footer>
+
+<script src="js/scripts.js"></script>
+</body>
+</html>
